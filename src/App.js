@@ -94,7 +94,7 @@ export default function Game() {
         <ol>{moves}</ol>
       </div>
       <div className="ad">
-        <Hello></Hello>
+        {/* <Hello></Hello> */}
         <FilterableProductTable data={productData}></FilterableProductTable>
       </div>
     </div>

@@ -88,3 +88,16 @@ body {
 .game-info {
   margin-left: 20px;
 }
+
+.productContainer {
+  width: 800px;
+}
+
+.productTable {
+  display: flex;
+}
+
+.productRow {
+  flex-grow: 1;
+  width: 200px;
+}
